@@ -1,8 +1,8 @@
 {
-  "GET /health": 251213.74,
-  "GET /": 227885.45,
-  "GET /json": 223830.67,
-  "GET /users/123": 231139.01,
-  "POST /items": 114492.87,
-  "GET /status201": 221207.88
+  "GET /health": 232795.39,
+  "GET /": 240919.16,
+  "GET /json": 228988.91,
+  "GET /users/123": 237486.89,
+  "POST /items": 118246.76,
+  "GET /status201": 215782.62
 }
