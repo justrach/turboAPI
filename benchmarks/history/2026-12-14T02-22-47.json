@@ -1,0 +1,51 @@
+{
+  "timestamp": "2026-12-14T02-22-47",
+  "results": {
+    "GET /health": 130588.98,
+    "GET /": 130778.98,
+    "GET /json": 121326.88,
+    "GET /users/123": 127246.49,
+    "POST /items": 76151.04,
+    "GET /status201": 118243.78
+  },
+  "detailed": {
+    "GET /health": {
+      "requests_per_second": 130588.98,
+      "latency_avg_ms": 0.14062,
+      "latency_p99_ms": 0.86
+    },
+    "GET /": {
+      "requests_per_second": 130778.98,
+      "latency_avg_ms": 0.1389,
+      "latency_p99_ms": 0.82
+    },
+    "GET /json": {
+      "requests_per_second": 121326.88,
+      "latency_avg_ms": 0.1453,
+      "latency_p99_ms": 0.811
+    },
+    "GET /users/123": {
+      "requests_per_second": 127246.49,
+      "latency_avg_ms": 0.13502,
+      "latency_p99_ms": 0.391
+    },
+    "POST /items": {
+      "requests_per_second": 76151.04,
+      "latency_avg_ms": 0.29804,
+      "latency_p99_ms": 0.656
+    },
+    "GET /status201": {
+      "requests_per_second": 118243.78,
+      "latency_avg_ms": 0.16155,
+      "latency_p99_ms": 0.78
+    }
+  },
+  "commit": "0de5a4502e93ca999d3522d1a3a4e95ca10f9fb5",
+  "runner": "ci-main",
+  "os": "ubuntu-latest",
+  "vcpus": "2",
+  "duration": 10,
+  "threads": 4,
+  "connections": 100,
+  "workers": 24
+}
